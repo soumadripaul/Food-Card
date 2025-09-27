@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodCards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title"> FoodCards</h1>
+            <p class="subtitle">Discover delicious meals from around the world</p>
+        </header>
+        
+        <div class="search-section">
+            <label for="country-input">Search Country</label>
+            <input type="text" id="country-input" placeholder="e.g., Indian">
+            <button id="search-btn">Search</button>
+        </div>
+        
+        <div class="cards-container">
+            <div id="cards-grid" class="cards-grid">
+            </div>
+            <div id="loading" class="loading">
+                <p>Loading meals...</p>
+            </div>
+            <div id="error-message" class="error-message">
+                <p>No meals found or error occurred. Please try another country.</p>
+            </div>
+        </div>
+        
+    <script src="script.js"></script>
+</body>
+</html>
