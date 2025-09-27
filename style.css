@@ -47,11 +47,13 @@ body {
     text-align: center;
 }
 
-label {
-    display: block;
-    margin-bottom: 10px;
+.search-section label {
+    display: inline-block;
+    vertical-align: middle;
+    margin-bottom: 0;
+    margin-right: 10px;
     font-weight: bold;
-    font-size: 1.1rem;
+    font-size: 1.2rem;
 }
 
 #country-input {
